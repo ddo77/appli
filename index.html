@@ -1,34 +1,59 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L'appli propertips avec David DE OLIVEIRA</title><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Montserrat,"Segoe UI",sans-serif;color:#00628C;background:#fff;text-align:center;max-width:430px;margin:0 auto}
-header{padding:18px 20px 12px}header img{width:170px}
-.moi{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:52% 30%;border:3px solid #E87722;display:block;margin:14px auto 6px}
-p.n{font-size:14px;font-weight:600}
-h1{font-size:21px;margin:14px 20px 4px}
-h2{font-size:16px;margin:18px 16px 8px}
-.id{margin:0 24px;border:2px solid #E87722;padding:12px;font-size:22px;font-weight:800}
-button,.b{display:block;width:calc(100% - 48px);margin:8px 24px;padding:14px;border:2px solid #00628C;border-radius:8px;font:700 16px Montserrat,"Segoe UI",sans-serif;text-decoration:none;background:#fff;color:#00628C}
-button{background:#E87722;border-color:#E87722;color:#fff}
-.b.moi-tel{background:#00628C;color:#fff}
-.pas{list-style:none;margin:6px 24px;text-align:left;counter-reset:p}.pas li{counter-increment:p;position:relative;padding:5px 0 5px 34px;font-size:13.5px;line-height:1.4;color:#1d2733}.pas li:before{content:counter(p);position:absolute;left:0;top:4px;width:22px;height:22px;border-radius:50%;background:#00628C;color:#fff;font-size:12px;font-weight:700;line-height:22px;text-align:center}.b.store{background:#00628C;color:#fff}.note{font-size:13px;margin:4px 24px}
-footer{margin-top:20px;padding:12px 16px;border-top:1px solid #dfe6ec;font-size:9px;line-height:1.35;color:#1d2733;text-align:left}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Montserrat,"Segoe UI",sans-serif;color:#00628C;background:#eef4f8;text-align:center;max-width:430px;margin:0 auto}
+.haut{background:#fff;padding:14px 0 10px}.haut img{width:150px}
+.hero{background:linear-gradient(160deg,#0a7aa8,#00628C 45%,#003a55);color:#fff;padding:22px 16px 0;overflow:hidden}
+.hero .q{font-size:22px;font-weight:800;line-height:1.25}
+.hero .prix{font-size:82px;font-weight:800;color:#ffb066;line-height:1.05;margin-top:6px;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+.hero .prix sup{font-size:30px}
+.hero .s{font-size:14px;font-weight:600;line-height:1.45}
+.duo{display:flex;align-items:flex-end;margin-top:8px}
+.duo img{width:53%;display:block;margin-left:-16px}
+.duo div{flex:1;text-align:left;padding:0 0 22px 6px}
+.duo b{display:block;font-size:17px}.duo span{display:block;font-size:12px;font-weight:600;margin:2px 0 14px}
+.go{display:block;background:#E87722;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:15px 8px;border-radius:40px;text-align:center;box-shadow:0 5px 0 #b4560f}
+h1{font-size:26px;font-weight:800;margin:24px 12px 2px}
+.sous{font-size:13px;font-weight:600;color:#1d2733}
+.g{position:relative;margin:38px 12px 0;background:#fff;border-radius:20px;padding:34px 14px 16px;box-shadow:0 6px 20px rgba(0,60,90,.14)}
+.num{position:absolute;top:-26px;left:50%;margin-left:-27px;width:54px;height:54px;border-radius:50%;background:#E87722;color:#fff;font:800 26px/46px Montserrat,sans-serif;border:4px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.18)}
+h2{font-size:20px;font-weight:800;margin-bottom:12px}
+.deux{display:flex;gap:10px}
+.b{display:block;width:100%;padding:15px 8px;border:2px solid #00628C;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;background:#fff;color:#00628C;text-align:center}
+.b.plein{background:#00628C;color:#fff;font-size:18px}
+.fil{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin-top:12px}
+.fil span{background:#eef4f8;border-radius:30px;padding:9px 12px;font-size:12.5px;font-weight:700;color:#1d2733;white-space:nowrap}
+.fil em{font-style:normal;font-weight:800;color:#E87722;font-size:18px}
+.champ{margin-top:10px;text-align:left;border:2px dashed #E87722;border-radius:14px;padding:9px 11px 11px;background:#fff7f0}
+.champ small{display:block;font-size:12px;font-weight:700;color:#1d2733}
+.champ div{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px}
+.champ b{font-size:21px;font-weight:800;white-space:nowrap}
+.champ button{border:0;border-radius:10px;padding:13px 16px;font:800 14px Montserrat,"Segoe UI",sans-serif;background:#E87722;color:#fff}
+.note{font-size:12.5px;line-height:1.45;color:#1d2733;margin-top:10px}
+.fin{margin-top:12px;background:#e7f6ec;color:#146c34;border:2px solid #1e8e46;border-radius:12px;padding:12px;font-size:15px;font-weight:800}
+.fin small{display:block;font-size:12.5px;font-weight:600;color:#1d2733;margin-top:3px}
+.aide{margin:18px 12px 0;background:#fff;border-radius:20px;border:2px solid #00628C;padding:14px}
+.aide h2{font-size:18px}.aide .b+.b{margin-top:8px}
+.apres{margin-top:26px;background:linear-gradient(160deg,#00628C,#003a55);color:#fff;padding:24px 16px}
+.apres h2{font-size:23px}
+.e{display:flex;align-items:center;gap:12px;text-align:left;background:rgba(255,255,255,.12);border-radius:16px;padding:12px}
+.e i{font-style:normal;font-size:28px;flex:none;width:52px;height:52px;line-height:52px;background:#fff;border-radius:50%;text-align:center}
+.e b{display:block;font-size:15px}.e span{display:block;font-size:12.5px;line-height:1.4;margin-top:2px}
+.bas{font-size:22px;color:#ffb066;font-weight:800;line-height:1.4}
+.parr{margin:18px 12px 0;background:#fff7f0;border:2px solid #E87722;border-radius:20px;padding:18px 14px;color:#1d2733;font-size:14px;line-height:1.5}
+.parr .ico{font-size:40px;line-height:1.2}.parr h2{color:#00628C}
+.parr .go{margin-top:14px}
+footer{margin-top:22px;padding:14px 16px;background:#fff;font-size:9px;line-height:1.35;color:#1d2733;text-align:left}
+.ast{font-size:10.5px;margin-bottom:8px}
 </style></head><body>
-<header><img src="logo-propertips.png" alt="propertips by iad"><img class="moi" src="david-flyer.jpg" alt="David"><p class="n">David DE OLIVEIRA, votre conseiller immobilier</p></header>
-<h1>3 gestes, et c'est fait</h1>
-<h2>1. Copiez mon parrainage</h2>
-<div class="id">DE OLIVEIRA · 495999</div>
-<button onclick="navigator.clipboard.writeText('495999');this.textContent='495999 copié ✓'">Copier 495999</button>
-<button onclick="navigator.clipboard.writeText('DE OLIVEIRA');this.textContent='DE OLIVEIRA copié ✓'">Copier DE OLIVEIRA</button>
-<h2>2. Installez l'appli (gratuit)</h2>
-<a class="b store" id="ios" href="https://apps.apple.com/fr/app/id1054618680">Sur iPhone</a>
-<a class="b store" id="and" href="https://play.google.com/store/apps/details?id=com.nosrezo.appnosrezo2">Sur Android</a>
-<ol class="pas"><li>Touchez le bouton bleu : votre magasin d'applications s'ouvre.</li><li>Touchez <b class="ti">« Obtenir »</b><b class="ta">« Installer »</b> et attendez la fin.</li><li>Touchez <b>« Ouvrir »</b>.</li></ol>
-<h2>3. Inscrivez-vous dans l'appli</h2>
-<ol class="pas"><li>Dans l'appli, créez votre compte avec vos informations.</li><li>À la case du parrain : appui long, puis <b>«&nbsp;Coller&nbsp;»</b>.</li><li>Pour la deuxième case : revenez ici, copiez l'autre, retournez dans l'appli et collez.</li></ol>
-<h2>Bloqué ou une question ?</h2>
-<a class="b moi-tel" href="tel:+33668275245">Appelez-moi : 06 68 27 52 45</a>
-<a class="b" href="sms:+33668275245">Envoyez-moi un SMS</a>
-<footer>EI David DE OLIVEIRA, mandataire indépendant en immobilier (sans détention de fonds), agent commercial immatriculé au RSAC de MEAUX sous le n° 949328314, RCP MMA IARD n° 127104506. Titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS au capital de 100 000 €, RCS Melun n° 503 676 421, siège social au 1 allée de la Ferme de Varâtre, immeuble Carré Haussmann III, 77127 Lieusaint, titulaire de la carte professionnelle « transaction sur immeubles et fonds de commerce » n° CPI 7702 2018 000 028 002 délivrée par la Chambre de commerce et d'industrie de Seine-et-Marne. GENERALI IARD n° AN260587/14973, 89 rue Taitbout, 75009 Paris, garantie par la CEGC (garantie financière), 59 avenue Pierre Mendès-France, 75013 Paris (110 000 € sans manipulation de fonds). Document d'information non contractuel, conditions modifiables sans préavis. Tous les conseillers iad sont des agents commerciaux indépendants (sans détention de fonds) de la SAS I@D France immatriculés au RSAC, titulaires de la carte de démarchage immobilier pour le compte de la société I@D France. propertips est le nom commercial de la société NosRezo, SAS au capital de 15 000 €, siège social : immeuble Carré Haussmann III, allée de la Ferme de Varâtre, 77127 Lieusaint, RCS Melun 800 118 788. propertips est une filiale et un partenaire privilégié du groupe iad.</footer>
-<script>var u=navigator.userAgent;if(/iPhone|iPad/.test(u)){document.getElementById("and").style.display="none";h(".ta")}else if(/Android/.test(u)){document.getElementById("ios").style.display="none";h(".ti")}function h(s){document.querySelectorAll(s).forEach(function(e){e.style.display="none"})}</script>
+<div class="haut"><img src="logo-propertips.png" alt="propertips by iad"></div>
+<div class="hero"><p class="q">Un proche veut vendre<br>son logement ?</p><div class="prix">500&nbsp;€<sup>*</sup></div><p class="s">en moyenne pour vous,<br>une fois l'acte authentique signé</p><div class="duo"><img src="david-detoure.png" alt="David"><div><b>David DE OLIVEIRA</b><span>Votre conseiller immobilier</span><a class="go" href="#go">Je commence ↓</a></div></div></div>
+<h1 id="go">3 gestes, et c'est fait</h1><p class="sous">Inscription gratuite</p>
+<section class="g"><div class="num">1</div><h2>Installez l'appli</h2><div class="deux"><a class="b plein" href="https://apps.apple.com/fr/app/id1054618680">iPhone</a><a class="b plein" href="https://play.google.com/store/apps/details?id=com.nosrezo.appnosrezo2">Android</a></div><div class="fil"><span>Obtenir / Installer</span><em>›</em><span>Ouvrir</span><em>›</em><span>S'inscrire</span></div></section>
+<section class="g"><div class="num">2</div><h2>Remplissez vos infos</h2><div class="fil"><span>🙂 Nom, prénom</span><span>📍 Ville, code postal</span><span>📞 Téléphone</span><span>📧 E-mail</span></div></section>
+<section class="g"><div class="num">3</div><h2>Ajoutez mon parrainage</h2><div class="champ"><small>ID de votre parrain</small><div><b>495999</b><button onclick="navigator.clipboard.writeText('495999');this.textContent='Copié ✓'">Copier</button></div></div><div class="champ"><small>Nom ou prénom de votre parrain</small><div><b>DE OLIVEIRA</b><button onclick="navigator.clipboard.writeText('DE OLIVEIRA');this.textContent='Copié ✓'">Copier</button></div></div><p class="note">Copiez, puis appui long dans la case et «&nbsp;Coller&nbsp;».<br>Revenez ici pour la deuxième.</p><div class="fin">✅ Cochez les cases, puis validez<small>Dernier bouton : «&nbsp;Devenir membre&nbsp;»<br>Réservé aux 18 ans et plus</small></div></section>
+<div class="aide"><h2>Bloqué ou une question ?</h2><a class="b plein" href="tel:+33668275245">📞 06 68 27 52 45</a><a class="b" href="sms:+33668275245">💬 Envoyez-moi un SMS</a></div>
+<div class="apres"><h2>Et après ?</h2><div class="e"><i>🏡</i><div><b>Un proche veut vendre ou acheter</b><span>Famille, ami, collègue, voisin… Demandez son accord.</span></div></div><p class="bas">↓</p><div class="e"><i>📲</i><div><b>Signalez-le dans l'appli</b><span>Ou appelez-moi : je fais la démarche avec vous.</span></div></div><p class="bas">↓</p><div class="e"><i>🎉</i><div><b>Acte authentique signé</b><span>Vous êtes récompensé. 500 €* en moyenne pour une vente.</span></div></div></div>
+<div class="parr"><div class="ico">🤝</div><h2>Parrainez à votre tour</h2>Vos proches peuvent s'inscrire avec vous, et quand ils gagnent de l'argent, vous pouvez gagner aussi.<a class="go" href="tel:+33668275245">Appelez-moi pour les détails</a></div>
+<footer><p class="ast">* 500 € est la rémunération moyenne inférieure constatée pour l'année civile 2025 pour la catégorie « Mise en vente de biens », calculée sur les honoraires hors taxes perçus par les partenaires (sous réserve que propertips ait perçu cette rémunération). Montant indicatif, pouvant être imposable, versé une fois l'acte authentique signé, aux personnes majeures. Demandez l'accord de votre proche avant de transmettre ses coordonnées. Conditions sur propertips.com.</p>EI David DE OLIVEIRA, mandataire indépendant en immobilier (sans détention de fonds), agent commercial immatriculé au RSAC de MEAUX sous le n° 949328314, RCP MMA IARD n° 127104506. Titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS au capital de 100 000 €, RCS Melun n° 503 676 421, siège social au 1 allée de la Ferme de Varâtre, immeuble Carré Haussmann III, 77127 Lieusaint, titulaire de la carte professionnelle « transaction sur immeubles et fonds de commerce » n° CPI 7702 2018 000 028 002 délivrée par la Chambre de commerce et d'industrie de Seine-et-Marne. GENERALI IARD n° AN260587/14973, 89 rue Taitbout, 75009 Paris, garantie par la CEGC (garantie financière), 59 avenue Pierre Mendès-France, 75013 Paris (110 000 € sans manipulation de fonds). Document d'information non contractuel, conditions modifiables sans préavis. Tous les conseillers iad sont des agents commerciaux indépendants (sans détention de fonds) de la SAS I@D France immatriculés au RSAC, titulaires de la carte de démarchage immobilier pour le compte de la société I@D France. propertips est le nom commercial de la société NosRezo, SAS au capital de 15 000 €, siège social : immeuble Carré Haussmann III, allée de la Ferme de Varâtre, 77127 Lieusaint, RCS Melun 800 118 788. propertips est une filiale et un partenaire privilégié du groupe iad.</footer>
 </body></html>
