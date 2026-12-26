@@ -23,12 +23,9 @@ label input{position:absolute;opacity:0;width:1px;height:1px}label span{display:
 label input:checked+span{background:#0c182c;border-color:#0c182c;color:#fff}label input:focus-visible+span,button:focus-visible{outline:3px solid #e0be86}
 input.champ,textarea.champ{display:block;width:100%;background:#fff;color:#0c182c;font:16px "Segoe UI",sans-serif;resize:vertical}
 #merci{padding:40px 24px;text-align:center;font-size:17px;line-height:1.7}#merci a{color:#0c182c;font-weight:700}[hidden]{display:none!important}
-.haut{display:flex;align-items:flex-end;height:auto;min-height:240px}
-.haut div{position:static;flex:1;min-width:0;width:auto;align-self:center;padding:24px 6px 24px 20px}
-.haut img{position:static;flex:none;width:44%;height:auto;margin-right:-4px}
-h1{font-size:clamp(27px,8.4vw,34px)}
+.haut img{height:auto;width:calc(100% - 140px);max-width:262px}
 </style><body>
-<div class="haut"><div><h1>Je vous rappelle</h1><p>David De Oliveira<br>Conseiller immobilier</p><small>Disponible 7j/7,<br>de 9 h à 22 h</small></div><img src="david.png" alt="David De Oliveira"></div>
+<div class="haut"><div><h1>Je vous<br>rappelle</h1><p>David De Oliveira<br>Conseiller immobilier</p><small>Disponible 7j/7,<br>de 9 h à 22 h</small></div><img src="david.png" alt="David De Oliveira"></div>
 <form id="f" action="https://docs.google.com/forms/d/e/1FAIpQLSdNU3FDeZfplijmhBq6rxOfNOQv96_L5hkErkiafIEr3vzQTw/formResponse" method="post"><h2>Votre projet</h2><div class="choix">
 <label><input type="radio" name="entry.443013094" value="Vendre ou faire évaluer mon bien" required><span>Vendre / évaluer</span></label><label><input type="radio" name="entry.443013094" value="Acheter"><span>Acheter</span></label><label><input type="radio" name="entry.443013094" value="Louer"><span>Louer</span></label><label><input type="radio" name="entry.443013094" value="Devenir conseiller iad"><span>Devenir conseiller</span></label></div>
 <input class="champ" name="entry.900506308" placeholder="Prénom et nom" aria-label="Prénom et nom" autocomplete="name" required><input class="champ" type="tel" name="entry.1546034173" placeholder="Téléphone" aria-label="Téléphone" autocomplete="tel" pattern="[0-9+ .()-]{8,}" required><input class="champ" name="entry.698571921" placeholder="Ville" aria-label="Ville" autocomplete="address-level2" required><textarea class="champ" name="entry.221372105" rows="2" placeholder="Un message (facultatif)" aria-label="Message"></textarea>
