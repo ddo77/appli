@@ -1,0 +1,43 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>David De Oliveira te liga</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:"Segoe UI",sans-serif;background:#fff;color:#0c182c;max-width:430px;margin:0 auto}
+h1,h2,q{font-family:Georgia,serif;font-weight:400}
+.haut{background:#0c182c;color:#fff;position:relative;height:250px;overflow:hidden}
+.haut img{position:absolute;right:-8px;bottom:0;height:208px}
+.haut div{position:absolute;left:24px;top:30px;width:220px;z-index:1}
+h1{font-size:34px;line-height:1.15}.haut p{margin-top:14px;font-size:15px;line-height:1.45;color:#e0be86}
+.haut small{display:block;margin-top:18px;font-size:13px;line-height:1.5}
+form{padding:22px 24px 8px}h2{font-size:19px;margin-bottom:12px}
+.choix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.choix span{border:1.5px solid #c4aa7e;border-radius:30px;padding:12px 6px;text-align:center;font-size:15px}
+.choix span.on{background:#0c182c;border-color:#0c182c;color:#fff}
+.champ{border:1.5px solid #c4aa7e;border-radius:12px;padding:14px 16px;margin-bottom:12px;font-size:16px;color:#5c5648}
+button{width:100%;border:0;border-radius:30px;background:#0c182c;color:#fff;font:19px Georgia,serif;padding:17px;margin-top:6px}
+.rgpd{font-size:12px;color:#4a4436;text-align:center;margin-top:10px;line-height:1.45}
+.avis{margin:18px 24px;border-top:1px solid #e3d6bd;border-bottom:1px solid #e3d6bd;padding:16px 4px;text-align:center}
+q{quotes:none;font-size:17px;font-style:italic;line-height:1.4;display:block}.avis p{font-size:13px;margin-top:8px;color:#4a4436}
+.avis b{display:block;margin-top:6px;color:#8b6934;font-size:14px}
+.logo{display:block;width:74px;margin:6px auto 10px}
+footer{padding:0 24px 20px;font-size:10px;line-height:1.4;color:#333}
+label input{position:absolute;opacity:0;width:1px;height:1px}label span{display:block;height:100%;cursor:pointer}
+label input:checked+span{background:#0c182c;border-color:#0c182c;color:#fff}label input:focus-visible+span,button:focus-visible{outline:3px solid #e0be86}
+input.champ,textarea.champ{display:block;width:100%;background:#fff;color:#0c182c;font:16px "Segoe UI",sans-serif;resize:vertical}
+#merci{padding:40px 24px;text-align:center;font-size:17px;line-height:1.7}#merci a{color:#0c182c;font-weight:700}[hidden]{display:none!important}
+.haut img{position:absolute;right:0;top:0;height:100%;width:calc(100% - 162px);object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
+.haut{min-height:276px;height:auto}.haut div{position:relative;top:auto;left:auto;padding:24px 0 20px 22px;width:200px;z-index:1}
+.haut small{margin-top:14px}.haut b{display:block;margin-top:14px;color:#e0be86;font-size:15px;letter-spacing:2px}.haut em{display:block;font-style:normal;font-size:12px}
+button{font-size:17px!important;white-space:nowrap;padding-left:8px!important;padding-right:8px!important}
+@media(max-width:350px){button{font-size:15px!important}}
+</style><body>
+<div class="haut"><div><h1>Eu ligo<br>pra você</h1><p>David De Oliveira<br>Consultor imobiliário</p><small>Disponível 7 dias por semana,<br>das 9h às 22h (Paris)</small><b>★★★★★</b><em>5/5 Google e Immodvisor**</em></div><img src="../photo.jpg" alt="David De Oliveira"></div>
+<form id="f" action="https://docs.google.com/forms/d/e/1FAIpQLSf645dNTqwxQgsWnGYaZp5v9vh585-uByNWMscikpB6O_lLxw/formResponse" method="post"><h2>Seu projeto</h2><div class="choix">
+<label><input type="radio" name="entry.443013094" value="Vender ou avaliar o meu imóvel" required><span>Vender / avaliar</span></label><label><input type="radio" name="entry.443013094" value="Comprar"><span>Comprar</span></label><label><input type="radio" name="entry.443013094" value="Arrendar / Alugar"><span>Alugar</span></label><label><input type="radio" name="entry.443013094" value="Ser consultor iad"><span>Ser consultor</span></label></div>
+<input class="champ" name="entry.900506308" pattern=".*[^ ].*" placeholder="Nome e sobrenome" aria-label="Nome e sobrenome" autocomplete="name" required><input class="champ" type="tel" name="entry.1546034173" placeholder="Telefone" aria-label="Telefone" autocomplete="tel" pattern="(?=([^0-9]*[0-9]){8})[0-9+ .\(\)\-]+" required><input class="champ" name="entry.698571921" pattern=".*[^ ].*" placeholder="Cidade" aria-label="Cidade" autocomplete="address-level2" required><textarea class="champ" name="entry.221372105" rows="2" placeholder="Uma mensagem (opcional)" aria-label="Mensagem"></textarea>
+<button>Pedir ao David para me ligar</button>
+<p class="rgpd">Seus dados são usados apenas por David De Oliveira<br>para falar com você sobre o seu projeto.</p></form>
+<div id="merci" hidden><h2>Obrigado, foi enviado.</h2><p>Vou te ligar.<br>É urgente? <a href="tel:+33668275245">+33 6 68 27 52 45</a></p></div>
+<script>f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
+try{await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.hidden=true;merci.hidden=false;scrollTo(0,0)}
+catch(x){b.disabled=false;b.textContent='Pedir ao David para me ligar';alert("O envio falhou. Me ligue: +33 6 68 27 52 45.")}});</script>
+<div class="avis"><q>“Se há uma coisa para guardar, é que o David nunca desiste.”</q><p>Wilfried, vendedor. Avaliação Immodvisor, novembro de 2026 (traduzida do francês).</p></div>
+<img class="logo" src="../logo.png" alt="iad"><footer>** Avis disponibles sur Google (card.pm/iad/david.de-oliveira, source 12.2026 : Google) et sur immodvisor.com/professionnels/mandataire-immobilier/pro/iad-france-david-de-oliveira-76416 (source 12.2026 : site certifié AFNOR NF Service).<br>EI David DE OLIVEIRA, mandataire indépendant en immobilier (sans détention de fonds), agent commercial immatriculé au RSAC de MEAUX sous le n° 949328314, RCP MMA IARD n° 127104506. Titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS au capital de 100 000 €, RCS Melun n° 503 676 421, siège social au 1 allée de la Ferme de Varâtre, immeuble Carré Haussmann III, 77127 Lieusaint, titulaire de la carte professionnelle « transaction sur immeubles et fonds de commerce » n° CPI 7702 2018 000 028 002 délivrée par la Chambre de commerce et d'industrie de Seine-et-Marne. GENERALI IARD n° AN260587/14973, 89 rue Taitbout, 75009 Paris, garantie par la CEGC (garantie financière), 59 avenue Pierre Mendès-France, 75013 Paris (110 000 € sans manipulation de fonds). Document d'information non contractuel, conditions modifiables sans préavis. Tous les conseillers iad sont des agents commerciaux indépendants (sans détention de fonds) de la SAS I@D France immatriculés au RSAC, titulaires de la carte de démarchage immobilier pour le compte de la société I@D France.</footer></body></html>
