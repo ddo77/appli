@@ -1,0 +1,38 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Être rappelé par David De Oliveira</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:"Segoe UI",sans-serif;background:#fff;color:#0c182c;max-width:430px;margin:0 auto}
+h1,h2,q{font-family:Georgia,serif;font-weight:400}
+.haut{background:#0c182c;color:#fff;position:relative;height:250px;overflow:hidden}
+.haut img{position:absolute;right:-8px;bottom:0;height:208px}
+.haut div{position:absolute;left:24px;top:30px;width:220px;z-index:1}
+h1{font-size:34px;line-height:1.15}.haut p{margin-top:14px;font-size:15px;line-height:1.45;color:#e0be86}
+.haut small{display:block;margin-top:18px;font-size:13px;line-height:1.5}
+form{padding:22px 24px 8px}h2{font-size:19px;margin-bottom:12px}
+.choix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.choix span{border:1.5px solid #c4aa7e;border-radius:30px;padding:12px 6px;text-align:center;font-size:15px}
+.choix span.on{background:#0c182c;border-color:#0c182c;color:#fff}
+.champ{border:1.5px solid #c4aa7e;border-radius:12px;padding:14px 16px;margin-bottom:12px;font-size:16px;color:#5c5648}
+button{width:100%;border:0;border-radius:30px;background:#0c182c;color:#fff;font:19px Georgia,serif;padding:17px;margin-top:6px}
+.rgpd{font-size:12px;color:#4a4436;text-align:center;margin-top:10px;line-height:1.45}
+.avis{margin:18px 24px;border-top:1px solid #e3d6bd;border-bottom:1px solid #e3d6bd;padding:16px 4px;text-align:center}
+q{quotes:none;font-size:17px;font-style:italic;line-height:1.4;display:block}.avis p{font-size:13px;margin-top:8px;color:#4a4436}
+.avis b{display:block;margin-top:6px;color:#8b6934;font-size:14px}
+.logo{display:block;width:74px;margin:6px auto 10px}
+footer{padding:0 24px 20px;font-size:10px;line-height:1.4;color:#333}
+label input{position:absolute;opacity:0;width:1px;height:1px}label span{display:block;height:100%;cursor:pointer}
+label input:checked+span{background:#0c182c;border-color:#0c182c;color:#fff}label input:focus-visible+span,button:focus-visible{outline:3px solid #e0be86}
+input.champ,textarea.champ{display:block;width:100%;background:#fff;color:#0c182c;font:16px "Segoe UI",sans-serif;resize:vertical}
+#merci{padding:40px 24px;text-align:center;font-size:17px;line-height:1.7}#merci a{color:#0c182c;font-weight:700}[hidden]{display:none!important}
+</style><body>
+<div class="haut"><div><h1>Je vous rappelle</h1><p>David De Oliveira<br>Conseiller immobilier</p><small>Disponible 7j/7,<br>de 9 h à 22 h</small></div><img src="david.png" alt="David De Oliveira"></div>
+<form id="f" action="https://docs.google.com/forms/d/e/1FAIpQLSdNU3FDeZfplijmhBq6rxOfNOQv96_L5hkErkiafIEr3vzQTw/formResponse" method="post"><h2>Votre projet</h2><div class="choix">
+<label><input type="radio" name="entry.443013094" value="Vendre ou faire évaluer mon bien" required><span>Vendre / évaluer</span></label><label><input type="radio" name="entry.443013094" value="Acheter"><span>Acheter</span></label><label><input type="radio" name="entry.443013094" value="Louer"><span>Louer</span></label><label><input type="radio" name="entry.443013094" value="Devenir conseiller iad"><span>Devenir conseiller</span></label></div>
+<input class="champ" name="entry.900506308" placeholder="Prénom et nom" aria-label="Prénom et nom" autocomplete="name" required><input class="champ" type="tel" name="entry.1546034173" placeholder="Téléphone" aria-label="Téléphone" autocomplete="tel" pattern="[0-9+ .()-]{8,}" required><input class="champ" name="entry.698571921" placeholder="Ville" aria-label="Ville" autocomplete="address-level2" required><textarea class="champ" name="entry.221372105" rows="2" placeholder="Un message (facultatif)" aria-label="Message"></textarea>
+<button>Rappelez-moi</button>
+<p class="rgpd">Vos informations servent uniquement à David De Oliveira<br>pour vous recontacter au sujet de votre projet.</p></form>
+<div id="merci" hidden><h2>Merci, c'est envoyé.</h2><p>Je vous rappelle.<br>Une urgence ? <a href="tel:+33668275245">06 68 27 52 45</a></p></div>
+<script>f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Envoi…';
+try{await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.hidden=true;merci.hidden=false;scrollTo(0,0)}
+catch(x){b.disabled=false;b.textContent='Rappelez-moi';alert("L'envoi a échoué. Appelez-moi au 06 68 27 52 45.")}});</script>
+<div class="avis"><q>« S'il y a une chose à retenir, c'est que David ne lâche jamais rien. »</q><p>Wilfried, vendeur. Avis Immodvisor, novembre 2026.</p><b>★★★★★ Google 5/5 · Immodvisor 5/5</b></div>
+<img class="logo" src="logo.png" alt="iad"><footer>EI David DE OLIVEIRA, mandataire indépendant en immobilier (sans détention de fonds), agent commercial immatriculé au RSAC de MEAUX sous le n° 949328314, RCP MMA IARD n° 127104506. Titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS au capital de 100 000 €, RCS Melun n° 503 676 421, siège social au 1 allée de la Ferme de Varâtre, immeuble Carré Haussmann III, 77127 Lieusaint, titulaire de la carte professionnelle « transaction sur immeubles et fonds de commerce » n° CPI 7702 2018 000 028 002 délivrée par la Chambre de commerce et d'industrie de Seine-et-Marne. GENERALI IARD n° AN260587/14973, 89 rue Taitbout, 75009 Paris, garantie par la CEGC (garantie financière), 59 avenue Pierre Mendès-France, 75013 Paris (110 000 € sans manipulation de fonds). Document d'information non contractuel, conditions modifiables sans préavis. Tous les conseillers iad sont des agents commerciaux indépendants (sans détention de fonds) de la SAS I@D France immatriculés au RSAC, titulaires de la carte de démarchage immobilier pour le compte de la société I@D France.</footer></body></html>
