@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L'appli propertips avec David DE OLIVEIRA</title><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,"Segoe UI",sans-serif;color:#00628C;background:#fff;text-align:center;max-width:430px;margin:0 auto}
+header{padding:18px 20px 12px}header img{width:170px}
+.moi{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:52% 30%;border:3px solid #E87722;display:block;margin:14px auto 6px}
+p.n{font-size:14px;font-weight:600}
+h1{font-size:21px;margin:14px 20px 4px}
+h2{font-size:16px;margin:18px 16px 8px}
+.id{margin:0 24px;border:2px solid #E87722;padding:12px;font-size:22px;font-weight:800}
+button,.b{display:block;width:calc(100% - 48px);margin:8px 24px;padding:14px;border:2px solid #00628C;border-radius:8px;font:700 16px Montserrat,"Segoe UI",sans-serif;text-decoration:none;background:#fff;color:#00628C}
+button{background:#E87722;border-color:#E87722;color:#fff}
+.b.moi-tel{background:#00628C;color:#fff}
+.note{font-size:13px;margin:4px 24px}
+footer{margin-top:20px;padding:12px 16px;border-top:1px solid #dfe6ec;font-size:9px;line-height:1.35;color:#1d2733;text-align:left}
+</style></head><body>
+<header><img src="logo-propertips.png" alt="propertips by iad"><img class="moi" src="david-flyer.jpg" alt="David"><p class="n">David DE OLIVEIRA, votre conseiller immobilier</p></header>
+<h1>2 gestes, et c'est fait</h1>
+<h2>1. Copiez mon parrainage</h2>
+<div class="id">DE OLIVEIRA · 495999</div>
+<button onclick="navigator.clipboard.writeText('495999');this.textContent='495999 copié ✓'">Copier 495999</button>
+<button onclick="navigator.clipboard.writeText('DE OLIVEIRA');this.textContent='DE OLIVEIRA copié ✓'">Copier DE OLIVEIRA</button>
+<h2>2. Installez l'appli (gratuit)</h2>
+<a class="b" id="ios" href="https://apps.apple.com/fr/app/id1054618680">Sur iPhone</a>
+<a class="b" id="and" href="https://play.google.com/store/apps/details?id=com.nosrezo.appnosrezo2">Sur Android</a>
+<p class="note">À l'inscription, collez-les dans les deux cases « parrain », l'un après l'autre.</p>
+<h2>Bloqué ou une question ?</h2>
+<a class="b moi-tel" href="tel:+33668275245">Appelez-moi : 06 68 27 52 45</a>
+<a class="b" href="sms:+33668275245">Envoyez-moi un SMS</a>
+<footer>EI David DE OLIVEIRA, mandataire indépendant en immobilier (sans détention de fonds), agent commercial immatriculé au RSAC de MEAUX sous le n° 949328314, RCP MMA IARD n° 127104506. Titulaire de la carte de démarchage immobilier pour le compte de la société I@D France SAS au capital de 100 000 €, RCS Melun n° 503 676 421, siège social au 1 allée de la Ferme de Varâtre, immeuble Carré Haussmann III, 77127 Lieusaint, titulaire de la carte professionnelle « transaction sur immeubles et fonds de commerce » n° CPI 7702 2018 000 028 002 délivrée par la Chambre de commerce et d'industrie de Seine-et-Marne. GENERALI IARD n° AN260587/14973, 89 rue Taitbout, 75009 Paris, garantie par la CEGC (garantie financière), 59 avenue Pierre Mendès-France, 75013 Paris (110 000 € sans manipulation de fonds). Document d'information non contractuel, conditions modifiables sans préavis. Tous les conseillers iad sont des agents commerciaux indépendants (sans détention de fonds) de la SAS I@D France immatriculés au RSAC, titulaires de la carte de démarchage immobilier pour le compte de la société I@D France. propertips est le nom commercial de la société NosRezo, SAS au capital de 15 000 €, siège social : immeuble Carré Haussmann III, allée de la Ferme de Varâtre, 77127 Lieusaint, RCS Melun 800 118 788. propertips est une filiale et un partenaire privilégié du groupe iad.</footer>
+<script>var u=navigator.userAgent;if(/iPhone|iPad/.test(u))document.getElementById("and").style.display="none";else if(/Android/.test(u))document.getElementById("ios").style.display="none";</script>
+</body></html>
