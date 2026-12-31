@@ -36,7 +36,7 @@ button{font-size:17px!important;white-space:nowrap;padding-left:8px!important;pa
 <span class="req"><input class="champ" name="entry.900506308" pattern=".*[^ ].*" placeholder="First and last name" aria-label="First and last name" autocomplete="name" required></span><span class="req"><input class="champ" type="tel" name="entry.1546034173" placeholder="Phone" aria-label="Phone" autocomplete="tel" pattern="(?=([^0-9]*[0-9]){8})[0-9+ .\(\)\-]+" required></span><span class="req"><input class="champ" name="entry.698571921" pattern=".*[^ ].*" placeholder="Town" aria-label="Town" autocomplete="address-level2" required></span><textarea class="champ" name="entry.221372105" rows="2" placeholder="A message (optional)" aria-label="Message"></textarea>
 <p class="legende">* Required fields</p>
 <button>Ask David to call me back</button>
-<p class="rgpd">Your details are used only by David De Oliveira<br>to contact you about your project.</p></form>
+<p class="rgpd">Your details are used only by David De Oliveira<br>to contact you about your project.<br><br>Any sales call requires your prior consent, unless it relates to an ongoing contract.</p></form>
 <div id="merci" hidden><h2>Thank you, it has been sent.</h2><p>I will call you back.<br>Urgent? <a href="tel:+33668275245">+33 6 68 27 52 45</a></p></div>
 <script>f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Sending…';
 try{await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.hidden=true;merci.hidden=false;scrollTo(0,0)}
