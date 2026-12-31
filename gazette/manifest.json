@@ -1,0 +1,1 @@
+{"name": "La Gazette de la Pierre", "short_name": "Gazette", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0a1a33", "theme_color": "#0a1a33", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
