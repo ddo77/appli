@@ -36,7 +36,7 @@ button{font-size:17px!important;white-space:nowrap;padding-left:8px!important;pa
 <span class="req"><input class="champ" name="entry.900506308" pattern=".*[^ ].*" placeholder="Nome e apelido" aria-label="Nome e apelido" autocomplete="name" required></span><span class="req"><input class="champ" type="tel" name="entry.1546034173" placeholder="Telefone" aria-label="Telefone" autocomplete="tel" pattern="(?=([^0-9]*[0-9]){8})[0-9+ .\(\)\-]+" required></span><span class="req"><input class="champ" name="entry.698571921" pattern=".*[^ ].*" placeholder="Cidade" aria-label="Cidade" autocomplete="address-level2" required></span><textarea class="champ" name="entry.221372105" rows="2" placeholder="Uma mensagem (opcional)" aria-label="Mensagem"></textarea>
 <p class="legende">* Campos obrigatórios</p>
 <button>Pedir ao David que me ligue</button>
-<p class="rgpd">Os seus dados são usados apenas por David De Oliveira<br>para o contactar sobre o seu projeto.</p></form>
+<p class="rgpd">Os seus dados são usados apenas por David De Oliveira<br>para o contactar sobre o seu projeto.<br><br>Qualquer contacto comercial por telefone exige o seu consentimento prévio, salvo no âmbito de um contrato em curso.</p></form>
 <div id="merci" hidden><h2>Obrigado, foi enviado.</h2><p>Vou ligar-lhe.<br>É urgente? <a href="tel:+33668275245">+33 6 68 27 52 45</a></p></div>
 <script>f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='A enviar…';
 try{await fetch(f.action,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))});f.hidden=true;merci.hidden=false;scrollTo(0,0)}
