@@ -1,1 +1,1 @@
-{"name": "Mon accord pour être appelé", "short_name": "Accord appel", "start_url": "./", "display": "standalone", "background_color": "#0a1a33", "theme_color": "#0a1a33", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Appel - David De Oliveira", "short_name": "Appel", "start_url": "./", "display": "standalone", "background_color": "#0a1a33", "theme_color": "#0a1a33", "icons": [{"src": "icone.png?v=2", "sizes": "512x512", "type": "image/png"}]}
